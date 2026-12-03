@@ -2,10 +2,19 @@
   "version": 1,
   "note": "Référence tablette (Build.MODEL) → numéro EPREL officiel et DAS déclaré par le fabricant. Valeurs vérifiées uniquement.",
   "models": {
-    "TB311FU": { "eprel": "2226205" },
+    "TB311FU": {
+      "eprel": "2226205"
+    },
     "TB361FU": {
       "eprel": "2402485",
-      "sar": { "trunk": "1,528", "limbs": "1,528", "source": "Guide de démarrage rapide Lenovo TB361FU/TB361ZU" }
+      "sar": {
+        "trunk": "1,528",
+        "limbs": "1,528",
+        "source": "Guide de démarrage rapide Lenovo TB361FU/TB361ZU"
+      }
+    },
+    "NDL-W09": {
+      "eprel": "2363436"
     }
   }
 }
