@@ -26,7 +26,12 @@
       }
     },
     "HEY3-W00": {
-      "eprel": "2333157"
+      "eprel": "2333157",
+      "sar": {
+        "trunk": "0,77",
+        "limbs": "1,82",
+        "source": "Site officiel HONOR France, fiche HONOR Pad 10 (mêmes valeurs Fnac, Auchan)"
+      }
     }
   }
 }
