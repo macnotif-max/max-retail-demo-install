@@ -32,6 +32,37 @@
         "limbs": "1,82",
         "source": "Site officiel HONOR France, fiche HONOR Pad 10 (mêmes valeurs Fnac, Auchan)"
       }
+    },
+    "SM-X520": {
+      "eprel": "2284544",
+      "sar": {
+        "trunk": "0,381",
+        "limbs": "0,381",
+        "source": "Site officiel Samsung France, fiche Galaxy Tab S10 FE Wi-Fi (mêmes valeurs materiel.net, LDLC)"
+      }
+    },
+    "SM-X230": {
+      "eprel": "2472907",
+      "sar": {
+        "trunk": "0,311",
+        "limbs": "0,311",
+        "source": "Site officiel Samsung France, fiche Galaxy Tab A11+ Wi-Fi (mêmes valeurs Boulanger, Electro Dépôt)"
+      }
+    },
+    "SM-X130": {
+      "eprel": "2417657",
+      "sar": {
+        "trunk": "0,29",
+        "limbs": "0,29",
+        "source": "Site officiel Samsung France, Galaxy Tab A11 Wi-Fi (même valeur Rue du Commerce)"
+      }
+    },
+    "25099RP13G": {
+      "eprel": "2440269",
+      "sar": {
+        "trunk": "0,992",
+        "source": "Guide de démarrage rapide Xiaomi Redmi Pad 2 Pro (25099RP13G)"
+      }
     }
   }
 }
