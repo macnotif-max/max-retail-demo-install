@@ -3,7 +3,12 @@
   "note": "Référence tablette (Build.MODEL) → numéro EPREL officiel et DAS déclaré par le fabricant. Valeurs vérifiées uniquement.",
   "models": {
     "TB311FU": {
-      "eprel": "2226205"
+      "eprel": "2226205",
+      "sar": {
+        "trunk": "1,389",
+        "limbs": "1,389",
+        "source": "Guide de démarrage rapide Lenovo TB311FU/TB311XU (DAS UE 10 g, 0 mm)"
+      }
     },
     "TB361FU": {
       "eprel": "2402485",
@@ -14,7 +19,11 @@
       }
     },
     "NDL-W09": {
-      "eprel": "2363436"
+      "eprel": "2363436",
+      "sar": {
+        "trunk": "1,30",
+        "source": "Notice HONOR Pad X8a (valeur tronc confirmée par Orange) — DAS membres à vérifier dans la boîte"
+      }
     },
     "HEY3-W00": {
       "eprel": "2333157"
