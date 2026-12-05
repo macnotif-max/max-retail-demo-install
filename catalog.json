@@ -1,9 +1,10 @@
 {
   "version": 1,
-  "note": "Référence tablette (Build.MODEL) → numéro EPREL officiel et DAS déclaré par le fabricant. Valeurs vérifiées uniquement.",
+  "note": "Référence tablette (Build.MODEL) → numéro EPREL officiel, DAS déclaré par le fabricant et indice de réparabilité UE (champ 21 de la fiche EPREL, noté sur 5). Valeurs vérifiées uniquement.",
   "models": {
     "TB311FU": {
       "eprel": "2226205",
+      "shelf": { "repairIndex": "4,05", "source": "Fiche EPREL 2226205 (indice de réparabilité UE, sur 5)" },
       "sar": {
         "trunk": "1,389",
         "limbs": "1,389",
@@ -12,6 +13,7 @@
     },
     "TB361FU": {
       "eprel": "2402485",
+      "shelf": { "repairIndex": "4,05", "source": "Fiche EPREL 2402485 (indice de réparabilité UE, sur 5)" },
       "sar": {
         "trunk": "1,528",
         "limbs": "1,528",
@@ -20,6 +22,7 @@
     },
     "NDL-W09": {
       "eprel": "2363436",
+      "shelf": { "repairIndex": "3,17", "source": "Fiche EPREL 2363436 (indice de réparabilité UE, sur 5)" },
       "sar": {
         "trunk": "1,30",
         "source": "Notice HONOR Pad X8a (valeur tronc confirmée par Orange) — DAS membres à vérifier dans la boîte"
@@ -27,6 +30,7 @@
     },
     "HEY3-W00": {
       "eprel": "2333157",
+      "shelf": { "repairIndex": "3,17", "source": "Fiche EPREL 2333157 (indice de réparabilité UE, sur 5)" },
       "sar": {
         "trunk": "0,77",
         "limbs": "1,82",
@@ -35,6 +39,7 @@
     },
     "SM-X520": {
       "eprel": "2284544",
+      "shelf": { "repairIndex": "2,82", "source": "Fiche EPREL 2284544 (indice de réparabilité UE, sur 5)" },
       "sar": {
         "trunk": "0,381",
         "limbs": "0,381",
@@ -43,6 +48,7 @@
     },
     "SM-X230": {
       "eprel": "2472907",
+      "shelf": { "repairIndex": "2,80", "source": "Fiche EPREL 2472907 (indice de réparabilité UE, sur 5)" },
       "sar": {
         "trunk": "0,311",
         "limbs": "0,311",
@@ -51,6 +57,7 @@
     },
     "SM-X130": {
       "eprel": "2417657",
+      "shelf": { "repairIndex": "2,72", "source": "Fiche EPREL 2417657 (indice de réparabilité UE, sur 5)" },
       "sar": {
         "trunk": "0,29",
         "limbs": "0,29",
@@ -59,6 +66,7 @@
     },
     "25099RP13G": {
       "eprel": "2440269",
+      "shelf": { "repairIndex": "2,74", "source": "Fiche EPREL 2440269 (indice de réparabilité UE, sur 5)" },
       "sar": {
         "trunk": "0,992",
         "source": "Guide de démarrage rapide Xiaomi Redmi Pad 2 Pro (25099RP13G)"
